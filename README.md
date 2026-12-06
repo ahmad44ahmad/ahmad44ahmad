@@ -1,16 +1,16 @@
-## Hi there 👋
+### Ahmad Abdullah Alshahri
 
-<!--
-**ahmad44ahmad/ahmad44ahmad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physiotherapy specialist at the Comprehensive Rehabilitation Centre in Al-Baha, Saudi Arabia. I write software for the problems I meet at work: disability rights, infection control and quality management.
 
-Here are some ideas to get you started:
+**What I build**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Basira**: a rights-based digital platform for rehabilitation centres, designed around the UN Convention on the Rights of Persons with Disabilities. Running as a pilot on a single device with test data, in preparation for a field trial. *Next.js, TypeScript, PostgreSQL. Private repository.*
+- **Smart Infection-Control Trainer**: a prototype app for the Basic Infection Control Skills Licence (BICSL-RC) in rehabilitation centres, with a smart trainer, in four languages. *Next.js, TypeScript. Private repository.*
+- **[bareed](https://github.com/ahmad44ahmad/bareed)**: Arabic email-archive search. Streaming MBOX parser, SQLite FTS5, FastAPI and React, with Arabic normalization and diacritic-insensitive search.
+
+Most of my repositories are private. The contribution graph below counts that work without showing it.
+
+**Elsewhere**
+
+- [LinkedIn](https://www.linkedin.com/in/ahmad-abdullah-alshahri)
+- [Microsoft Learn profile](https://learn.microsoft.com/en-us/users/a-a-alshahri015/)
