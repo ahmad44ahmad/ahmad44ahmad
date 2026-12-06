@@ -1,4 +1,4 @@
-### Ahmad Abdullah Alshahri
+### Ahmed Abdullah Shar Alshehri
 
 Physiotherapy specialist at the Comprehensive Rehabilitation Centre in Al-Baha, Saudi Arabia. I write software for the problems I meet at work: disability rights, infection control and quality management.
 
